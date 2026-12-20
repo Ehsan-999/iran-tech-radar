@@ -37,8 +37,6 @@ Iran Tech Radar aggregates software development, programming, and artificial int
 
 ### Screenshots
 
-> Drop your actual screenshots into `docs/screenshots/` using the filenames below.
-
 #### Overview & Market Analytics (`index.html`)
 
 | Dashboard Overview | Market Insights (`marketInsights`) |
@@ -241,7 +239,6 @@ python3 -m unittest discover -s python/tests -v
 ### Contributing & License
 
 Issues, bug reports, and pull requests improving technology extraction, filters, or dashboard analytics are welcome.  
-If publishing publicly, add your preferred license (for example, `MIT`) in a `LICENSE` file.
 
 ---
 
@@ -264,8 +261,6 @@ If publishing publicly, add your preferred license (for example, `MIT`) in a `LI
 - [مشارکت و لایسنس](#مشارکت-و-لایسنس)
 
 ### اسکرین‌شات‌ها
-
-> برای نمایش تصاویر واقعی پروژه، اسکرین‌شات‌ها را با نام‌های زیر در مسیر `docs/screenshots/` قرار دهید.
 
 #### نمای کلی و تحلیل بازار (`index.html`)
 
@@ -469,4 +464,3 @@ python3 -m unittest discover -s python/tests -v
 ### مشارکت و لایسنس
 
 پیشنهادها، گزارش باگ‌ها و Pull Requestها برای بهبود دقت استخراج فناوری‌ها، پشتیبانی از منابع جدید یا ارتقای داشبورد خوش‌آمدگویی می‌شوند.  
-برای انتشار عمومی مخزن، لایسنس مورد نظر خود (مثلاً `MIT`) را در فایل `LICENSE` قرار دهید.
