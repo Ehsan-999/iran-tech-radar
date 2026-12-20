@@ -1,0 +1,17 @@
+# Keeps the data fresh: collects JobVision every COLLECT_INTERVAL_MINUTES (default 360).
+#   sudo systemctl daemon-reload && sudo systemctl enable --now iran-tech-radar-scheduler
+# It resumes the schedule after a reboot (based on the last run stored in the database).
+[Unit]
+Description=Iran Tech Radar collection scheduler
+After=network.target postgresql.service
+
+[Service]
+User=radar
+WorkingDirectory=/opt/iran-tech-radar
+EnvironmentFile=/opt/iran-tech-radar/.env
+ExecStart=/opt/iran-tech-radar/.venv/bin/python manage.py run_scheduler
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

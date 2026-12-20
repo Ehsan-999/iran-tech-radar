@@ -1,0 +1,16 @@
+# Copy to /etc/systemd/system/, adjust the paths and user, then:
+#   sudo systemctl daemon-reload && sudo systemctl enable --now iran-tech-radar-web
+[Unit]
+Description=Iran Tech Radar API (gunicorn)
+After=network.target postgresql.service
+
+[Service]
+User=radar
+WorkingDirectory=/opt/iran-tech-radar
+EnvironmentFile=/opt/iran-tech-radar/.env
+ExecStart=/opt/iran-tech-radar/.venv/bin/gunicorn config.wsgi:application --bind 127.0.0.1:8000 --workers 3 --timeout 60
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

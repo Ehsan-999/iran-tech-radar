@@ -1,0 +1,13 @@
+{
+  "description": "Analyze the Iranian software job market with a data-driven platform that aggregates job postings, highlights technology trends, and supports job seekers and recruiters.",
+  "icons" : {
+    "icon": "/itr-favicon.png"
+  },
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
